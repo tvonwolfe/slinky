@@ -46,6 +46,7 @@ get "/" do
       <head>
         <title>Slinky</title>
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta charset="utf-8">
         <script type="module" src="https://cdn.jsdelivr.net/npm/@hotwired/turbo@latest/dist/turbo.es2017-esm.min.js"></script>
         <link rel="stylesheet" href="/stylesheets/application.css">
       </head>
